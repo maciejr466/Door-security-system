@@ -1,0 +1,13 @@
+# Ignore configuration files
+config.h
+include/config.h
+# Ignore build files and directories
+.pio
+.pio/
+.pioenvs/
+.piolibdeps/
+.clangd/
+.cache/
+# secret files
+secret.h
+include/secret.h
