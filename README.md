@@ -41,3 +41,5 @@ stateDiagram-v2
 ## Pinout summary 
 | Component | Module Pin | ESP32 Pin | Notes |
 | :--- | :--- | :--- | :--- |
+| **Reed switch MC-38 NC** | `Wire 1 / Wire 2` | `GPIO 4` | Internal `INPUT_PULLUP`  `LOW` = open, `HIGH` = closed |
+| **Reed switch MC-38 NC** | `Wire 1 / Wire 2` | `GND` | ground |
