@@ -43,3 +43,5 @@ stateDiagram-v2
 | :--- | :--- | :--- | :--- |
 | **Reed switch MC-38 NC** | `Wire 1 / Wire 2` | `GPIO 4` | Internal `INPUT_PULLUP`  `LOW` = open, `HIGH` = closed |
 | **Reed switch MC-38 NC** | `Wire 1 / Wire 2` | `GND` | ground |
+| **RTC DS3231** | `SDA`, `SCL`, `VCC`, `GND` | `GPIO 8`, `GPIO 9`, `3.3V`, `GND` | Shared I2C bus (`0x68`), powered from `3.3V`; `SQW` and `32K` unconnected |
+| **LCD 1602A (I2C PCF8574)** | `SDA`, `SCL`, `VCC`, `GND` | `GPIO 8`, `GPIO 9`, `5V`, `GND` | Shared I2C bus (`0x27` or `0x3F`), powered from `5V` |
